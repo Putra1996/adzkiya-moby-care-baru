@@ -1,0 +1,10 @@
+{
+  "name": "adzkiya-moby-care-baru",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Adzkiya Mom Baby Care — reservasi, invoice, dan rekapan omset (Netlify-ready)",
+  "scripts": {
+    "start": "npx --yes serve public -l 4173 --no-port-switching",
+    "dev": "npx --yes serve public -l 4173 --no-port-switching"
+  }
+}
